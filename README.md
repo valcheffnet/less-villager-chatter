@@ -6,7 +6,7 @@ A trading hall with twenty villagers is loud. Each one says "hmm" about every 6 
 
 It runs on the server. Players join with a normal vanilla client and install nothing.
 
-**Download 1.0.2:** the [v1.0.2 release](https://github.com/valcheffnet/less-villager-chatter/releases/tag/v1.0.2) has a jar for each loader and Minecraft version, named `less-villager-chatter-<loader>-<minecraft>-1.0.2.jar`. Older versions are on the [releases page](https://github.com/valcheffnet/less-villager-chatter/releases), and the mod is also on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/less-villager-chatter) and [Modrinth](https://modrinth.com/mod/less-villager-chatter).
+**Download:** the jars for Minecraft 26.4 are in the [v1.0.3 release](https://github.com/valcheffnet/less-villager-chatter/releases/tag/v1.0.3), and the ones for 1.20.1 to 26.3 are in [v1.0.2](https://github.com/valcheffnet/less-villager-chatter/releases/tag/v1.0.2). There is one jar per loader and Minecraft version, named `less-villager-chatter-<loader>-<minecraft>-<version>.jar`. Older versions are on the [releases page](https://github.com/valcheffnet/less-villager-chatter/releases), and the mod is also on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/less-villager-chatter) and [Modrinth](https://modrinth.com/mod/less-villager-chatter).
 
 **Bugs or ideas?** Open an [issue](https://github.com/valcheffnet/less-villager-chatter/issues) here, or come to [Discord](https://discord.com/invite/X6yxJpk9Fz) if you'd rather just talk.
 
@@ -70,6 +70,7 @@ With the mod on your client, turn on "Use my volume on every server". From then 
 | 26.1.2 | Fabric, NeoForge | 25 |
 | 26.2 | Fabric, NeoForge | 25 |
 | 26.3 | Fabric, NeoForge | 25 |
+| 26.4, 26.4.1 | Fabric, NeoForge | 25 |
 
 Pick the file for your Minecraft version and loader. On Fabric, Fabric API is not needed and Mod Menu is optional, only for the settings screen.
 

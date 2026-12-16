@@ -4,7 +4,8 @@
 //   show    minecraft (Minecraft.setScreen, up to 26.1) or gui (Minecraft.gui.setScreen, 26.2 and newer)
 //   spawn   level (create(Level)), reason (create(Level, EntitySpawnReason)) or types (EntityTypes)
 //   testclient  legacy (widgets take raw mouse coordinates, up to 1.21.1), event (mouse events, 1.21.11 and 26.1),
-//               gui (screen in Minecraft.gui, 26.2) or sdl (SDL window, 26.3 and newer); used by the client smoke test
+//               gui (screen in Minecraft.gui, 26.2), sdl (SDL window, 26.3) or select (resolveAndSelectSound, 26.4 and
+//               newer); used by the client smoke test
 
 def root = rootProject.projectDir
 

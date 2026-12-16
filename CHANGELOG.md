@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Now also for Minecraft 26.4 on Fabric and NeoForge. The same files load on 26.4.1.
+- No other changes, so the files for older Minecraft versions stay at 1.0.2.
+
 ## 1.0.2
 
 - Now also for Minecraft 1.20.1 on Fabric and Forge, and for 1.21.1, 1.21.11, 26.1.2 and 26.2 on Fabric and NeoForge. On Forge the settings are under Mods > Config.

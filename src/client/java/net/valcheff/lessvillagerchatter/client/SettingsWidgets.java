@@ -6,7 +6,6 @@ import net.minecraft.client.gui.components.CycleButton;
 import net.minecraft.client.gui.components.Tooltip;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
-import net.minecraft.util.Mth;
 import net.valcheff.lessvillagerchatter.ChatterConfig;
 
 import java.util.List;
@@ -128,12 +127,17 @@ public final class SettingsWidgets {
 		}
 
 		private double toValue(int v) {
-			return (Mth.clamp(v, min, max) - min) / (double) (max - min);
+			return (clamp(v) - min) / (double) (max - min);
 		}
 
 		private int current() {
 			int raw = min + (int) Math.round(value * (max - min));
-			return Mth.clamp(Math.round(raw / (float) step) * step, min, max);
+			return clamp(Math.round(raw / (float) step) * step);
+		}
+
+		// Mth.clamp(int, int, int) is gone in 26.4, and Math.clamp needs Java 21.
+		private int clamp(int v) {
+			return Math.max(min, Math.min(max, v));
 		}
 
 		// setValue(double) is private before 1.21.2, so set the field and apply by hand.

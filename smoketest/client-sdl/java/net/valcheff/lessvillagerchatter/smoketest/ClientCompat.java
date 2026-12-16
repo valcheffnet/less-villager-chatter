@@ -10,7 +10,7 @@ import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.input.MouseButtonInfo;
 import org.lwjgl.sdl.SDLVideo;
 
-// Minecraft 26.3 and newer: the screen and overlay live in Minecraft.gui, the window is an SDL handle.
+// Minecraft 26.3: the screen and overlay live in Minecraft.gui, the window is an SDL handle.
 final class ClientCompat {
 	private ClientCompat() {
 	}
